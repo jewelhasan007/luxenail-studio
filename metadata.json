@@ -1,0 +1,7 @@
+{
+  "name": "LuxeNail Studio",
+  "description": "A modern, elegant, and feminine nail artist platform featuring online booking, portfolio gallery, and client management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
